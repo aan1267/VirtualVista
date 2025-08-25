@@ -23,10 +23,9 @@
    &nbsp;&nbsp;&#8226; **Mute/Unmute Audio**: Mute or unmute your microphone during a call.<br/>
    &nbsp;&nbsp;&#8226; **Video On/Off**: Turn your camera on or off during the call.<br/>
    Built a real-time video calling website using WebRTC to enable peer-to-peer audio and video communication
- between two users.
- • Implemented essential call controls like Connect/Disconnect, Mute/Unmute Audio, and Toggle Video On/Off.
- • Added real-time chat functionality using Socket.io so users can message each other during video calls.
- • Designed a fully responsive UI for both desktop and mobile devices.
+ between two users.<br/>
+ • Implemented essential call controls like Connect/Disconnect, Mute/Unmute Audio, and Toggle Video On/Off.<br/>
+ • Added real-time chat functionality using Socket.io so users can message each other during video calls.<br/>
 - Responsive design for desktop and mobile.
 
 
