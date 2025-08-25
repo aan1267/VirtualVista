@@ -21,7 +21,7 @@
 - **Call Controls**:<br/>
    &nbsp;&nbsp;&#8226; **Connect/Disconnect**: Start and end calls with a simple click.<br/>
    &nbsp;&nbsp;&#8226; **Mute/Unmute Audio**: Mute or unmute your microphone during a call.<br/>
-   &nbsp;&nbsp;&#8226; **Video On/Off**: Turn your camera on or off during the call.
+   &nbsp;&nbsp;&#8226; **Video On/Off**: Turn your camera on or off during the call.<br/>
    Built a real-time video calling website using WebRTC to enable peer-to-peer audio and video communication
  between two users.
  • Implemented essential call controls like Connect/Disconnect, Mute/Unmute Audio, and Toggle Video On/Off.
