@@ -18,6 +18,7 @@
 ## Features
 - **Real-time Video Calls**: Users can connect for one-on-one video calls
 - **Text Chat**: Send messages during the video call.
+- **AI-Powered Noise Suppression (WebRTC).
 - **Call Controls**:<br/>
    &nbsp;&nbsp;&#8226; **Connect/Disconnect**: Start and end calls with a simple click.<br/>
    &nbsp;&nbsp;&#8226; **Mute/Unmute Audio**: Mute or unmute your microphone during a call.<br/>
